@@ -104,7 +104,6 @@ public class EmpleadoController {
 	//@CrossOrigin(origins = "*") 
 	@PreAuthorize("hasRole('ROLE_ADMIN')")
 	@PostMapping("/empleadoNuevo")
-	//@RequestMapping(value="/empleados", method=RequestMethod.POST)
 	public ResponseEntity<?> createEmpleado(@Valid @RequestBody Empleado empleado) {
 		HttpHeaders responseHeaders = new HttpHeaders();
 		count = 0;

@@ -106,16 +106,11 @@ public class PlanillaAsistenciaController {
 	
 	
 	
-	
-	
-	
-	
 	//Crear un nuevo equipo
 	@CrossOrigin(origins = "*") 
 	@PreAuthorize("hasRole('ROLE_ADMIN')")
 	@PostMapping("/nuevaPlanillaAsistencia")
-	//@RequestMapping(value="/equipos", method=RequestMethod.POST)
-	public ResponseEntity<?> createplanillaAsistencia(@Valid @RequestBody PlanillaAsistencia detalleplanilla) {
+	public ResponseEntity<?> createplanillaAsistencia(@RequestBody PlanillaAsistencia detalleplanilla) {
 		
 		HttpHeaders responseHeaders = new HttpHeaders();
 			detalleplanilla = planillaAsistenciaRepository.save(detalleplanilla);
