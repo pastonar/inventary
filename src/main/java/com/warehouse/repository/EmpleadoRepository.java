@@ -20,7 +20,9 @@ public interface EmpleadoRepository extends CrudRepository<Empleado, Integer>{
 		
 		  @Query("select e from Empleado  e where e.idEmpleado = :idEmpleado")
 		  Optional<Empleado> findById(int idEmpleado) ;
-		 
+	
+	@Query("select e from Empleado  e where e.numId = :numId")
+	Optional<Empleado> findByNumId(String numId) ;	 
 	
 	@Query("select e from Empleado  e where e.numId LIKE :numId%")
 	List<Empleado> findAllByNumId(String numId) ;

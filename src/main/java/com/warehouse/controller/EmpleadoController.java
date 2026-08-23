@@ -57,7 +57,13 @@ public class EmpleadoController {
 	return new ResponseEntity<>(allEmpleado, HttpStatus.OK);
 	}
 	
-	
+
+	@GetMapping("/empleadoXIdentificcion")
+	public ResponseEntity<Optional<Empleado>> getEmpleadoById(@RequestParam String identificacion) {
+		//System.out.println(nombrecliente);
+		Optional<Empleado> empleado = empleadoRepository.findByNumId(identificacion) ;
+	return new ResponseEntity<>(empleado, HttpStatus.OK);
+	}
 	
 	@GetMapping("/empleadosXIdentificcion")
 	public ResponseEntity<Iterable<Empleado>> getAllEmpleadosById(@RequestParam String identificacion) {
