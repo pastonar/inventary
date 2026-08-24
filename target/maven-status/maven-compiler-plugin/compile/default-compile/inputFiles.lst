@@ -131,6 +131,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\LoginCont
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\Planilla.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EstadoEmpleadoRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ProduccionController.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\DatosEmpleadoDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\EmpleadoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\jwt\JwtUtils.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EmpleadoRepository.java

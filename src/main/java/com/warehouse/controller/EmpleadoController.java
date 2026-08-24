@@ -24,8 +24,10 @@ import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
 import com.warehouse.domain.empleados.Empleado;
+import com.warehouse.domain.planillaAsistencia.PlanillaAsistencia;
 import com.warehouse.domain.productos.Producto;
 import com.warehouse.dto.DetallePlanillaDTO;
+import com.warehouse.dto.DatosEmpleadoDTO;
 import com.warehouse.exception.ResourceNotFoundException;
 import com.warehouse.repository.EmpleadoRepository;
 
@@ -169,10 +171,13 @@ public class EmpleadoController {
 		@PatchMapping("/empleados/{idEmpleado}")
 		@CrossOrigin(origins = "*") 
 		//@PreAuthorize("hasRole('ROLE_ADMIN')")
-		public ResponseEntity<?> updateDetallePlanilla(@RequestBody Empleado empleado,
+		public ResponseEntity<?> updateDetallePlanilla(@RequestBody DatosEmpleadoDTO datosempleado,
 				   @PathVariable int idEmpleado) 
-{
-			empleadoRepository.save(empleado);
+{			Optional<Empleado> empleadoActual = empleadoRepository.findById(idEmpleado);
+			empleadoActual.get().setDireccion(datosempleado.getDireccion());
+			empleadoActual.get().setNumCelular(datosempleado.getNumCelular());
+			empleadoActual.get().setCodVerificacion(datosempleado.getCodVerificacion());
+			empleadoRepository.save(empleadoActual.get());
 			return new ResponseEntity<>(HttpStatus.OK);  
 }
 	

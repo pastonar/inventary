@@ -54,7 +54,29 @@ public class Empleado implements Cloneable {
 	@JoinColumn(name = "estado_actividad")
 	private EstadoEmpleado estado ;
 	
-		public int getIdEmpleado() {
+	
+	
+	
+	
+	public Empleado() {
+		super();
+	}
+
+	public Empleado(int idEmpleado, String numId, String nomCompleto, String direccion, String numCelular,
+			String codVerificacion, TipoIdentificacion tipoId, GrupoEmpleado grupo, EstadoEmpleado estado) {
+		super();
+		this.idEmpleado = idEmpleado;
+		this.numId = numId;
+		this.nomCompleto = nomCompleto;
+		this.direccion = direccion;
+		this.numCelular = numCelular;
+		this.codVerificacion = codVerificacion;
+		this.tipoId = tipoId;
+		this.grupo = grupo;
+		this.estado = estado;
+	}
+
+	public int getIdEmpleado() {
 		return idEmpleado;
 	}
 
@@ -141,4 +163,6 @@ public class Empleado implements Cloneable {
         return obj;
     }
 	
+
+
 }
