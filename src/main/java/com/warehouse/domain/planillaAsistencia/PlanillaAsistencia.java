@@ -10,8 +10,14 @@ package com.warehouse.domain.planillaAsistencia;
 
 
 
-import java.util.ArrayList;
-import java.util.List;
+/*import java.util.Date;
+import java.util.List;*/
+import java.time.LocalDate;
+import java.time.LocalTime;
+
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.warehouse.domain.empleados.Empleado;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -22,25 +28,8 @@ import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import jakarta.persistence.EnumType;
-import jakarta.persistence.Enumerated;
-import jakarta.persistence.NamedAttributeNode;
-import jakarta.persistence.NamedEntityGraph;
-import jakarta.persistence.OneToMany;
 import jakarta.persistence.Temporal;
 import jakarta.persistence.TemporalType;
-import org.hibernate.annotations.Cascade;
-import org.hibernate.annotations.CascadeType;
-import org.springframework.format.annotation.DateTimeFormat;
-
-import com.warehouse.domain.empleados.Empleado;
-import com.warehouse.domain.planillas.DetallePlanilla;
-import com.warehouse.domain.ventas.DetalleVentas;
-
-/*import java.util.Date;
-import java.util.List;*/
-import java.time.LocalDate;
-import java.time.LocalTime;
    
 @Entity
 @Table(name = "planillas_asistencia")
@@ -148,8 +137,7 @@ import java.time.LocalTime;
 
 	public double calcularHours()
 	{
-		int hi,hf,mt,mi,mf,st,si,sf;
-		long totalTime;
+		double hi,hf,mt,mi,mf,st,si,sf;
 		double ht = 0;
 		if (this.horaSalida.isAfter(this.horaEntrada))
 		{
@@ -162,9 +150,15 @@ import java.time.LocalTime;
 			sf = this.horaSalida.getSecond();
 			
 			ht = hf - hi;
+			/*
+			 * mt = Math.abs((mf/60) - (mi/60)); 
+			 * st = Math.abs((sf /3600)- (si/3600));
+			 */
 			mt = Math.abs((mf/60) - (mi/60));
 			st = Math.abs((sf /3600)- (si/3600));
 			ht = ht + mt + st;
+			ht = Math.round(ht * 100.0) / 100.0;
+			
 			}
 		return ht;
 	}
