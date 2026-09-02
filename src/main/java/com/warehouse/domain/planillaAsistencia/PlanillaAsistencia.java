@@ -149,16 +149,7 @@ import jakarta.persistence.TemporalType;
 			mf = this.horaSalida.getMinute();
 			sf = this.horaSalida.getSecond();
 			
-			ht = hf - hi;
-			/*
-			 * mt = Math.abs((mf/60) - (mi/60)); 
-			 * st = Math.abs((sf /3600)- (si/3600));
-			 */
-			mt = Math.abs((mf/60) - (mi/60));
-			st = Math.abs((sf /3600)- (si/3600));
-			ht = ht + mt + st;
-			ht = Math.round(ht * 100.0) / 100.0;
-			
+			ht = (hf+mf/60+sf/3600) - (hi+mi/60+si/3600);
 			}
 		return ht;
 	}
