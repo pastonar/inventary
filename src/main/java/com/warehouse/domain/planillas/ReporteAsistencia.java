@@ -36,17 +36,6 @@ public class ReporteAsistencia {
 	@Id	
 	private int idEmpleado;
 	
-		/*
-		 * @Column(name="fecha_elaboracion")
-		 * 
-		 * @DateTimeFormat(pattern="YYYY-MM-dd")
-		 * 
-		 * @Temporal(TemporalType.DATE)
-		 */
-		/*
-		 * @Column(name="fecha_elaboracion") private LocalDate fecElaboracion;
-		 */
-	
 	@Column(name="abreviatura") 
 	private String	abreviatura	= "";   
 	
@@ -102,12 +91,6 @@ public class ReporteAsistencia {
 	public void setNomCompleto(String nomCompleto) {
 		this.nomCompleto = nomCompleto;
 	}
-
-
-	
-
-
-	
 
 
 	public int getDiasTrabajadas() {

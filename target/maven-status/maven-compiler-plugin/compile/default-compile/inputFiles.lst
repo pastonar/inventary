@@ -5,6 +5,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\DetallePl
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\UserEntityDto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\RolEntity.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\clientes\GrupoCliente.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReportePlanillasAsistenciaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\KardexRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ProveedorRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\service\JwtService.java
@@ -18,6 +19,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\UserRepos
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\EstadoProductoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\KardexDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\TipoPersonaController.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillasAsistenciaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\BodegaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EmpleadoRepositoryDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\CreateUserDTO.java
@@ -29,6 +31,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ClienteRe
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\ventas\Ventas.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\VentaHeaderDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\DetalleVentasRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ReportePlanillaAsistenciaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\ventas\DetalleVentas.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PrincipalController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\SecurityConfig.java
@@ -38,9 +41,11 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\Equipo.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ProductoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\utilities\mat.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\GrupoClienteRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillasAsistencia\PlanillasAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\utilities\fechas.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ProductoRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\EstadoPlanilla.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\RangosFecha.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillaControllerDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ProveedorController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\EquipoController.java
@@ -50,6 +55,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\empleados\Tip
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\proveedores\TipoPersona.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillaAsistenciaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\TipoPersonaRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\ReportePlanillasAsistenciaDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\GrupoClienteController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\personas\Proveedor.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\EstadoEquipo.java
@@ -58,6 +64,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\VentasCon
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\productos\EstadoProducto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\productos\Unidad.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\KardexDTORepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReportePlanillasAsistenciaRepositoryDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\BodegaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\PrestamoEquipo.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\EmpleadoDTO.java
@@ -65,6 +72,8 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\DetallePl
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\empleados\EstadoEmpleado.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\VentasRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\VentasHeaderDTO.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\ReportePlanillaAsistenciaDTO.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillasAsistencia\ReportePlanillasAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\UnidadRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReporteAsistenciaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\ReporteAsistencia.java
@@ -93,6 +102,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\sel
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\productos\Producto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\SostenimientoRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ProduccionRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReportePlanillaAsistenciaRepositoryDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\UnidadProductoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillaAsistencia\PlanillaAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\DetalleVentasController.java
@@ -103,7 +113,9 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\DetallePl
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\sostenimiento\Sostenimiento.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\service\UserDetailsServiceImpl.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillaAsistencia\ReportePlanillaAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\ErrorDetail.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ReportePlanillasAsistenciaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\KardexController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EstadoEquipoRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\ClienteController.java
@@ -122,6 +134,9 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\Det
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\EquipoDto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\VentasRepositoryDto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\ventas\EstadoPago.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\PlanillasAsistenciaDTO.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReportePlanillaAsistenciaRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillasAsistenciaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\GrupoEmpleadoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\VentasListDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\UserEntity.java

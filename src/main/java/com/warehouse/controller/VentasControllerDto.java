@@ -101,8 +101,6 @@ public ResponseEntity<?> getVentas(@PathVariable Long ventasId) {
 @CrossOrigin(origins = "*") 
 @PreAuthorize("hasRole('ROLE_ADMIN')")
 @PostMapping("/nuevaFacturaVentaDto")
-//@RequestMapping(value="/equipos", method=RequestMethod.POST)
-// ventas con el precio de costo del producto
 
 public ResponseEntity<?> createVentas(@Valid @RequestBody VentasDto venta) {
 	double cantidadFacturada = 0;
