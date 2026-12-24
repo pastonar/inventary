@@ -18,6 +18,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PeriodoCa
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\UserRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\EstadoProductoController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\KardexDTO.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillasComprensorRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\TipoPersonaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillasAsistenciaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\BodegaRepository.java
@@ -72,6 +73,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\DetallePl
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\empleados\EstadoEmpleado.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\VentasRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\VentasHeaderDTO.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillasComprensorController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\ReportePlanillaAsistenciaDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillasAsistencia\ReportePlanillasAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\UnidadRepository.java
@@ -97,6 +99,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\AuthenticationRe
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EquipoRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\VentasControllerDto.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PresentacionProductoController.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\PlanillasComprensor\PlanillasComprensor.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\VentasHeaderRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\seleccionados.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\productos\Producto.java
