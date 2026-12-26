@@ -21,6 +21,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\KardexDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillasComprensorRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\TipoPersonaController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillasAsistenciaController.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\PlanillasComprensorControllerDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\BodegaRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EmpleadoRepositoryDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\CreateUserDTO.java
@@ -59,6 +60,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\TipoPerso
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\ReportePlanillasAsistenciaDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\GrupoClienteController.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\personas\Proveedor.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\PlanillasComprensorDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\EstadoEquipo.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\dto\PlanillasDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\VentasController.java
@@ -81,6 +83,7 @@ C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\ReporteAs
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\planillas\ReporteAsistencia.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\EmpleadoControllerDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\EstadoProductoRepository.java
+C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\PlanillasComprensorRepositoryDTO.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\repository\UserEntityRepository.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\domain\clientes\Cliente.java
 C:\sts-4.15.1.RELEASE\inventary\src\main\java\com\warehouse\controller\TipoIdentificacionController.java
